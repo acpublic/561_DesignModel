@@ -1,4 +1,6 @@
 # アーキテクチャパターン
+- https://qiita.com/H_Stephen/items/a8a982ab7b6a388742b6
+- https://qiita.com/shinkuFencer/items/f2651073fb71416b6cd7
 ## 登場人物
 ### View
 1. 画面に出す（表示する）
